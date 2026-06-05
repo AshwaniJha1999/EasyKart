@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Become Seller - EasyKart</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body{
+            background: linear-gradient(135deg, #111827, #1f2937);
+            min-height:100vh;
+        }
+
+        .seller-card{
+            border-radius:25px;
+            overflow:hidden;
+        }
+
+        .left-box{
+            background: linear-gradient(135deg, #ffc107, #ff9800);
+            color:#111;
+        }
+
+        .form-control{
+            border-radius:12px;
+            padding:12px;
+        }
+
+        .btn-seller{
+            border-radius:12px;
+            padding:12px;
+            font-weight:700;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container py-5">
+
+    <div class="row justify-content-center align-items-center">
+
+        <div class="col-lg-10">
+
+            <div class="card seller-card shadow-lg border-0">
+
+                <div class="row g-0">
+
+                    <div class="col-md-5 left-box p-5 d-flex flex-column justify-content-center">
+
+                        <h1 class="fw-bold mb-3">
+                            Start Selling on EasyKart
+                        </h1>
+
+                        <p class="fs-5">
+                            Create your shop, add products, and grow your business online.
+                        </p>
+
+                        <ul class="mt-4">
+                            <li>Add your products</li>
+                            <li>Manage orders</li>
+                            <li>Track revenue</li>
+                            <li>Reach more buyers</li>
+                        </ul>
+
+                    </div>
+
+                    <div class="col-md-7 p-5 bg-white">
+
+                        <h3 class="fw-bold mb-4 text-center">
+                            Seller Registration
+                        </h3>
+
+                        <form action="/seller/register" method="post">
+
+                            <div class="mb-3">
+                                <label class="form-label">Shop Name</label>
+                                <input type="text" name="shopName" class="form-control" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Owner Name</label>
+                                <input type="text" name="ownerName" class="form-control" required>
+                            </div>
+
+                            <div class="row">
+
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Business Email</label>
+                                    <input type="email" name="businessEmail" class="form-control" required>
+                                </div>
+
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Business Mobile</label>
+                                    <input type="text" name="businessMobile" class="form-control" required>
+                                </div>
+
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Business Address</label>
+                                <input type="text" name="address" class="form-control" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Business Description</label>
+                                <textarea name="businessDescription" class="form-control" rows="3" required></textarea>
+                            </div>
+
+                            <div class="mb-4">
+                                <label class="form-label">Store Logo Path</label>
+                                <input type="text" name="storeLogo" class="form-control" placeholder="store-logo.jpg">
+                            </div>
+
+                            <button type="submit" class="btn btn-warning w-100 btn-seller">
+                                Create Seller Account
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
